@@ -284,8 +284,8 @@ Subscriber information is stored in the MongoDB database. To add or modify subsc
    db.subscribers.insert({
      "imsi": "001010000000001",
      "msisdn": "1234567890",
-     "key": "00112233445566778899aabbccddeeff",
-     "opc": "ffeeddccbbaa99887766554433221100",
+     "key": "<LAB_OWNED_HEX_VALUE>",
+     "opc": "<LAB_OWNED_HEX_VALUE>",
      "ambr": {
        "uplink": "100000000",
        "downlink": "200000000"

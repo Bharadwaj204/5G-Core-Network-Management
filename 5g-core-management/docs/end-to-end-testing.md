@@ -40,8 +40,8 @@ This test verifies that a UE can successfully register with the network.
        "qci": 9,
        "arp": 8,
        "security": {
-         "auth-key": "22334455667788990011aabbccddeeff",
-         "opc": "ffeeffddccbbaa998877665544332211"
+         "auth-key": "<LAB_OWNED_HEX_VALUE>",
+         "opc": "<LAB_OWNED_HEX_VALUE>"
        },
        "ambr": {
          "uplink": "50000000",

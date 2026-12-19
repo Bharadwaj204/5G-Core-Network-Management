@@ -105,13 +105,15 @@ class SNMPAgent:
         metrics_thread.daemon = True
         metrics_thread.start()
         
-        # Create and run the SNMP dispatcher
-        dispatcher = AsyncoreDispatcher()
+        # Register transport dispatcher
+        self.snmpEngine.registerTransportDispatcher(self.snmpEngine.transportDispatcher)
+        
+        # Run the SNMP engine's transport dispatcher
         try:
-            dispatcher.runDispatcher()
+            self.snmpEngine.transportDispatcher.runDispatcher()
         except KeyboardInterrupt:
             print("\nShutting down SNMP agent...")
-            dispatcher.closeDispatcher()
+            self.snmpEngine.transportDispatcher.closeDispatcher()
             raise
 
 if __name__ == "__main__":

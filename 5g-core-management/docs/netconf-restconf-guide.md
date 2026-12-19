@@ -224,8 +224,8 @@ To provision a new subscriber:
        "qci": 9,
        "arp": 8,
        "security": {
-         "auth-key": "11223344556677889900aabbccddeeff",
-         "opc": "eeffddccbbaa99887766554433221100"
+         "auth-key": "<LAB_OWNED_HEX_VALUE>",
+         "opc": "<LAB_OWNED_HEX_VALUE>"
        },
        "ambr": {
          "uplink": "50000000",

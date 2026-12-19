@@ -6,6 +6,7 @@ This server provides a RESTful API for managing 5G core network functions
 using YANG models and following RFC 8040 standards.
 """
 
+import os
 from flask import Flask, jsonify, request, Response
 import json
 import xml.etree.ElementTree as ET
@@ -71,8 +72,8 @@ sample_subscriber = {
     "qci": 9,
     "arp": 8,
     "security": {
-        "auth-key": "00112233445566778899aabbccddeeff",
-        "opc": "ffeeddccbbaa99887766554433221100"
+        "auth-key": os.getenv("NMS_SUBSCRIBER_AUTH_KEY", "00000000000000000000000000000000"),
+        "opc": os.getenv("NMS_SUBSCRIBER_OPC", "00000000000000000000000000000000")
     },
     "ambr": {
         "uplink": "100000000",
